@@ -10,7 +10,7 @@ scope: [object]
 intent: "Produire des familles d'objets cohérents sans nommer leurs classes concrètes."
 authors: [clemence-dasse]
 updated: 2026-12-03
-status: draft
+status: published
 related:
   - { id: factory-method }
 source: https://refactoring.guru/fr/design-patterns/abstract-factory
